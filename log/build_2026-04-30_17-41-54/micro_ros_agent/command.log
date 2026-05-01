@@ -1,0 +1,1 @@
+Invoking command in '/home/vitalii/robot_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/vitalii/robot_ws/src/micro_ros_agent -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/vitalii/robot_ws/install/micro_ros_agent

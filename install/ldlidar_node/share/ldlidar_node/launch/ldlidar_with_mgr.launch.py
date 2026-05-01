@@ -1,0 +1,1 @@
+/home/vitalii/robot_ws/src/ldlidar_node/launch/ldlidar_with_mgr.launch.py

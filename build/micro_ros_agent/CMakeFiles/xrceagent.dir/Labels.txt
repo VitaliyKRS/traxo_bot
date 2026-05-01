@@ -1,0 +1,13 @@
+# Target labels
+ xrceagent
+# Source files and their labels
+/home/vitalii/robot_ws/build/micro_ros_agent/CMakeFiles/xrceagent
+/home/vitalii/robot_ws/build/micro_ros_agent/CMakeFiles/xrceagent.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/CMakeFiles/xrceagent-complete.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-build.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-configure.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-download.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-install.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-mkdir.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-patch.rule
+/home/vitalii/robot_ws/build/micro_ros_agent/agent/src/xrceagent-stamp/xrceagent-update.rule

@@ -1,0 +1,1 @@
+/home/vitalii/robot_ws/src/ldlidar_component/tools/include/ldlidar_tools.hpp

@@ -1,0 +1,11 @@
+services:
+  micro-ros-agent:
+    image: microros/micro-ros-agent:jazzy
+    container_name: uros_agent
+    restart: always
+    privileged: true
+    network_mode: host
+    volumes:
+      - /dev:/dev
+    # Replace /dev/ttyAMA0 with your specific GPIO UART port
+    command: serial --dev /dev/ttyAMA0 -b 115200 -v6

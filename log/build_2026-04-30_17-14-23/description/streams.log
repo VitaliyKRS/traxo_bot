@@ -1,0 +1,57 @@
+[0.019s] Invoking command in '/home/vitalii/robot_ws/build/description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/vitalii/robot_ws/description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/vitalii/robot_ws/install/description
+[0.155s] -- The C compiler identification is GNU 13.3.0
+[0.289s] -- The CXX compiler identification is GNU 13.3.0
+[0.320s] -- Detecting C compiler ABI info
+[0.529s] -- Detecting C compiler ABI info - done
+[0.545s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.546s] -- Detecting C compile features
+[0.547s] -- Detecting C compile features - done
+[0.573s] -- Detecting CXX compiler ABI info
+[0.803s] -- Detecting CXX compiler ABI info - done
+[0.823s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.823s] -- Detecting CXX compile features
+[0.823s] -- Detecting CXX compile features - done
+[0.829s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.156s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.313s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.354s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.409s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.427s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.450s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.476s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.581s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.586s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.727s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.754s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.790s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.902s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[1.943s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[1.947s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.176s] -- Added test 'lint_cmake' to check CMake code style
+[2.178s] -- Added test 'xmllint' to check XML markup files
+[2.181s] -- Configuring done (2.1s)
+[2.188s] -- Generating done (0.0s)
+[2.192s] -- Build files have been written to: /home/vitalii/robot_ws/build/description
+[2.213s] Invoked command in '/home/vitalii/robot_ws/build/description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/vitalii/robot_ws/description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/vitalii/robot_ws/install/description
+[2.215s] Invoking command in '/home/vitalii/robot_ws/build/description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/vitalii/robot_ws/build/description -- -j4 -l4
+[2.296s] Invoked command in '/home/vitalii/robot_ws/build/description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/vitalii/robot_ws/build/description -- -j4 -l4
+[2.317s] Invoking command in '/home/vitalii/robot_ws/build/description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/vitalii/robot_ws/build/description
+[2.334s] -- Install configuration: ""
+[2.341s] -- Execute custom install script
+[2.341s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description//urdf/robot.urdf.xacro
+[2.360s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/ament_index/resource_index/package_run_dependencies/description
+[2.379s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/ament_index/resource_index/parent_prefix_path/description
+[2.399s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/environment/ament_prefix_path.sh
+[2.418s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/environment/ament_prefix_path.dsv
+[2.441s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/environment/path.sh
+[2.461s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/environment/path.dsv
+[2.482s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/local_setup.bash
+[2.501s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/local_setup.sh
+[2.521s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/local_setup.zsh
+[2.540s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/local_setup.dsv
+[2.558s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/package.dsv
+[2.575s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/ament_index/resource_index/packages/description
+[2.591s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/cmake/descriptionConfig.cmake
+[2.608s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/cmake/descriptionConfig-version.cmake
+[2.626s] -- Symlinking: /home/vitalii/robot_ws/install/description/share/description/package.xml
+[2.647s] Invoked command in '/home/vitalii/robot_ws/build/description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/vitalii/robot_ws/build/description

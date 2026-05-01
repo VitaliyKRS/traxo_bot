@@ -1,0 +1,1 @@
+/home/vitalii/robot_ws/src/ldlidar_component/component/include/defines.hpp

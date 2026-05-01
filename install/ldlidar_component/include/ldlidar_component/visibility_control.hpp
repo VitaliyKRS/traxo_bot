@@ -1,1 +1,0 @@
-/home/vitalii/robot_ws/src/ldlidar_component/include/visibility_control.hpp

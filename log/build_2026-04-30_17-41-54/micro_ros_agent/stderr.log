@@ -1,1 +1,0 @@
-[0mCMake Error: The source "/home/vitalii/robot_ws/src/micro_ros_agent/CMakeLists.txt" does not match the source "/home/vitalii/robot_ws/src/micro_ros_agent/micro_ros_agent/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m

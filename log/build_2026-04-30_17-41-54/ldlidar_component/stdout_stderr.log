@@ -1,1 +1,0 @@
-[0mCMake Error: The source "/home/vitalii/robot_ws/src/ldlidar_component/CMakeLists.txt" does not match the source "/home/vitalii/robot_ws/src/ldrobot-lidar-ros2/ldlidar_component/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.[0m

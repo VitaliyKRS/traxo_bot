@@ -1,1 +1,0 @@
-Invoking command in '/home/vitalii/robot_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/vitalii/robot_ws/build/micro_ros_agent -- -j4 -l4

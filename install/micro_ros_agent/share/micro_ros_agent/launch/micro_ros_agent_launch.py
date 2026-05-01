@@ -1,1 +1,0 @@
-/home/vitalii/robot_ws/src/micro_ros_agent/launch/micro_ros_agent_launch.py

@@ -1,1 +1,0 @@
-/home/vitalii/robot_ws/src/ldlidar_component/ldlidar_driver/include/logger/log_module.h
